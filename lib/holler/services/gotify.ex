@@ -8,9 +8,9 @@ defmodule Holler.Services.Gotify do
 
   ## Examples
 
-      gotify://example.com/AqEtoken123456
-      gotify://example.com:8080/subpath/AqEtoken123456?priority=5&title=Alert
-      gotify://example.com/AqEtoken123456?disabletls=yes
+      gotify://example.com/AqEtoken1234567
+      gotify://example.com:8080/subpath/AqEtoken1234567?priority=5&title=Alert
+      gotify://example.com/AqEtoken1234567?disabletls=yes
 
   ## Params
 

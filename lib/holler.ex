@@ -4,13 +4,13 @@ defmodule Holler do
 
   ## Sending to a single service
 
-      Holler.send("gotify://hostname/AqEtoken123456", "Hello!")
+      Holler.send("gotify://hostname/AqEtoken1234567", "Hello!")
 
   ## Multiple services (reusable sender)
 
       {:ok, sender} = Holler.create_sender([
-        "gotify://host1/AqEtoken123456",
-        "gotify://host2/BqFtoken654321"
+        "gotify://host1/AqEtoken1234567",
+        "gotify://host2/AqFtoken7654321"
       ])
       Holler.Sender.send(sender, "Hello!")
 

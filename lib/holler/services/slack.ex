@@ -8,7 +8,7 @@ defmodule Holler.Services.Slack do
 
   ### Webhook (modern)
 
-      slack://hook:TXXXXXXXXX/BXXXXXXXXX/XXXXXXXXXXXXXXXXXXXXXXXX
+      slack://hook:TXXXXXXXXX-BXXXXXXXXX-XXXXXXXXXXXXXXXXXXXXXXXX@webhook
 
   ### Webhook (legacy — token spread across host and path)
 
@@ -30,7 +30,7 @@ defmodule Holler.Services.Slack do
 
   ## Examples
 
-      slack://hook:TXXXXXXXXX/BXXXXXXXXX/XXXXXXXXXXXXXXXXXXXXXXXX
+      slack://hook:TXXXXXXXXX-BXXXXXXXXX-XXXXXXXXXXXXXXXXXXXXXXXX@webhook
       slack://xoxb:TXXXXXXXXX-BXXXXXXXXX-XXXXXXXXXXXXXXXXXXXXXXXX@CXXXXXXXXXX?title=Alert&color=#ff0000
   """
 

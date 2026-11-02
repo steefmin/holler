@@ -20,7 +20,7 @@ end
 ### Send to a single service
 
 ```elixir
-Holler.send("gotify://example.com/AqEtoken123456", "Hello from Holler!")
+Holler.send("gotify://example.com/AqEtoken1234567", "Hello from Holler!")
 # => :ok
 ```
 
@@ -28,8 +28,8 @@ Holler.send("gotify://example.com/AqEtoken123456", "Hello from Holler!")
 
 ```elixir
 urls = [
-  "gotify://example.com/AqEtoken123456",
-  "slack://hook:TXXXXXXXX/BXXXXXXXX/XXXXXXXXXXXXXXXXXXXXXXXX",
+  "gotify://example.com/AqEtoken1234567",
+  "slack://hook:TXXXXXXXXX-BXXXXXXXXX-XXXXXXXXXXXXXXXXXXXXXXXX@webhook",
   "telegram://123456789:AABBccdd@telegram?chats=-100123456789"
 ]
 
@@ -54,7 +54,7 @@ Pass `click` to open a URL when the notification is tapped or clicked:
 
 ```elixir
 Holler.send(
-  "gotify://example.com/AqEtoken123456",
+  "gotify://example.com/AqEtoken1234567",
   "Your morning overview is ready",
   %{title: "Agents", click: "https://example.com/conversations/42"}
 )
@@ -71,7 +71,7 @@ and Bark as `url`. Every other service gets the URL as the last line of the mess
 | Discord      | `discord`       | `discord://token@webhook_id` |
 | Generic      | `generic`       | `generic://example.com/webhook` |
 | Google Chat  | `googlechat`    | `googlechat://chat.googleapis.com/v1/spaces/FOO/messages?key=bar&token=baz` |
-| Gotify       | `gotify`        | `gotify://example.com/AqEtoken123456` |
+| Gotify       | `gotify`        | `gotify://example.com/AqEtoken1234567` |
 | IFTTT        | `ifttt`         | `ifttt://webhookkey/?events=myevent` |
 | Join         | `join`          | `join://shoutrrr:apikey@join/?devices=device1` |
 | Matrix       | `matrix`        | `matrix://:accesstoken@matrix.example.com/` |
@@ -81,7 +81,7 @@ and Bark as `url`. Every other service gets the URL as the last line of the mess
 | Pushbullet   | `pushbullet`    | `pushbullet://myapitoken` |
 | Pushover     | `pushover`      | `pushover://shoutrrr:token@userkey/` |
 | Rocket.Chat  | `rocketchat`    | `rocketchat://example.com/tokenA/tokenB/general` |
-| Slack        | `slack`         | `slack://hook:TXXXXXXXX/BXXXXXXXX/XXXXXXXXXXXXXXXXXXXXXXXX` |
+| Slack        | `slack`         | `slack://hook:TXXXXXXXXX-BXXXXXXXXX-XXXXXXXXXXXXXXXXXXXXXXXX@webhook` |
 | Teams        | `teams`         | `teams://group@tenant/altId/groupOwner?host=org.webhook.office.com` |
 | Telegram     | `telegram`      | `telegram://botid:token@telegram?chats=@mychannel` |
 | Zulip        | `zulip`         | `zulip://bot%40example.com:apikey@org.zulipchat.com/?stream=general` |
