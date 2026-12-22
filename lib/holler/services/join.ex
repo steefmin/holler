@@ -100,6 +100,5 @@ defmodule Holler.Services.Join do
   defp maybe_param(params, _key, ""), do: params
   defp maybe_param(params, key, value), do: [{key, value} | params]
 
-  defp parse_query(nil), do: %{}
   defp parse_query(query), do: URI.decode_query(query)
 end

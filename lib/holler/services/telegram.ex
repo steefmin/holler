@@ -171,6 +171,5 @@ defmodule Holler.Services.Telegram do
     |> String.replace(">", "&gt;")
   end
 
-  defp parse_query(nil), do: %{}
   defp parse_query(query), do: URI.decode_query(query)
 end

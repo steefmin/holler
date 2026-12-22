@@ -129,7 +129,7 @@ defmodule Holler.Services.Matrix do
 
   defp resolve_rooms(base_url, token, config_rooms, override_rooms) do
     rooms =
-      if override_rooms != [] and override_rooms != nil, do: override_rooms, else: config_rooms
+      if override_rooms != [], do: override_rooms, else: config_rooms
 
     if rooms == [] do
       get_joined_rooms(base_url, token)

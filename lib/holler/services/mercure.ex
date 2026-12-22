@@ -139,6 +139,5 @@ defmodule Holler.Services.Mercure do
   defp to_string_or_empty(v) when is_binary(v), do: v
   defp to_string_or_empty(_), do: ""
 
-  defp parse_query(nil), do: %{}
   defp parse_query(query), do: URI.decode_query(query)
 end

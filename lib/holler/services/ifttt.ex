@@ -132,6 +132,5 @@ defmodule Holler.Services.IFTTT do
     end
   end
 
-  defp parse_query(nil), do: %{}
   defp parse_query(query), do: URI.decode_query(query)
 end
